@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Навчальний адаптивний сайт на CSS Grid та Sass із підтримкою доступності WCAG.">
+  <title>Проєкт на Sass — Лекція 8</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <h1>Назва проєкту</h1>
+      <nav aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="#main-content">Головна</a></li>
+          <li><a href="#cards">Матеріали</a></li>
+          <li><a href="#sidebar">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <h2>Напрями підготовки</h2>
+      <div id="cards" class="cards-grid">
+        <article class="card">
+          <span class="badge badge--it">Інформаційні системи</span>
+          <h3>Картка 1</h3>
+          <p>Розробка вебдодатків, хмарні сервіси та сучасна фронтенд-архітектура.</p>
+        </article>
+        <article class="card">
+          <span class="badge badge--law">Право</span>
+          <h3>Картка 2</h3>
+          <p>Правовий супровід ІТ-проєктів, інтелектуальна власність та захист даних.</p>
+        </article>
+        <article class="card">
+          <span class="badge badge--marketing">Маркетинг</span>
+          <h3>Картка 3</h3>
+          <p>Цифрова аналітика, просування брендів та стратегії залучення аудиторії.</p>
+        </article>
+      </div>
+    </main>
+
+    <aside id="sidebar" class="site-sidebar">
+      <h2>Корисні посилання</h2>
+      <ul>
+        <li><a href="https://sass-lang.com/documentation/">Документація Sass</a></li>
+        <li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/">Стандарт WCAG 2.2</a></li>
+      </ul>
+      <p>Контакт: student@example.com</p>
+    </aside>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Проєкт lecture8-site. Усі права захищено.</p>
+    </footer>
+  </div>
+</body>
+</html>
